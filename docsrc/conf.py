@@ -1,12 +1,9 @@
-from ablog.conf import *
-#  import . as module
-#  version = module.__version__
+from photon_platform.publish.global_conf import *
 
+org = "harmonic-resonance"
+org_name = "HARMONIC resonance"
 
-org = "HARMONIC resonance"
-org_name = "harmonic-resonance"
-
-repo = "harmonic-resonance"
-repo_name = "harmonic-resonance"
+repo = "harmonic-resonance.github.io"
+repo_name = "HARMONIC resonance"
 
 setup_globals(org, org_name, repo, repo_name)

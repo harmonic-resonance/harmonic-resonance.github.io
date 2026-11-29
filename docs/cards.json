@@ -1,0 +1,117 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "harmonic-resonance",
+    "org_name": "HARMONIC resonance",
+    "repo": "harmonic-resonance.github.io",
+    "repo_name": "HARMONIC resonance",
+    "title": "Harmonic Resonance",
+    "base_url": "https://harmonic-resonance.github.io/harmonic-resonance.github.io",
+    "github_url": "https://github.com/harmonic-resonance/harmonic-resonance.github.io",
+    "emblem": ""
+  },
+  "cards": {
+    "changelog": {
+      "id": "changelog",
+      "docname": "changelog",
+      "type": "article",
+      "title": "changelog",
+      "url": "https://harmonic-resonance.github.io/harmonic-resonance.github.io/changelog.html",
+      "description_source": "empty",
+      "image_alt": "changelog"
+    },
+    "demos/demo": {
+      "id": "demos/demo",
+      "docname": "demos/demo",
+      "type": "article",
+      "title": "demo",
+      "url": "https://harmonic-resonance.github.io/harmonic-resonance.github.io/demos/demo.html",
+      "description_source": "empty",
+      "image_alt": "demo"
+    },
+    "demos/index": {
+      "id": "demos/index",
+      "docname": "demos/index",
+      "type": "article",
+      "title": "demos",
+      "url": "https://harmonic-resonance.github.io/harmonic-resonance.github.io/demos/",
+      "description_source": "empty",
+      "image_alt": "demos"
+    },
+    "glossary": {
+      "id": "glossary",
+      "docname": "glossary",
+      "type": "article",
+      "title": "glossary",
+      "url": "https://harmonic-resonance.github.io/harmonic-resonance.github.io/glossary.html",
+      "description_source": "empty",
+      "image_alt": "glossary"
+    },
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "HARMONIC resonance",
+      "url": "https://harmonic-resonance.github.io/harmonic-resonance.github.io/",
+      "description": "HARMONIC resonance is a set of Python tools for generating music",
+      "description_source": "fallback",
+      "image_alt": "HARMONIC resonance"
+    },
+    "intro": {
+      "id": "intro",
+      "docname": "intro",
+      "type": "article",
+      "title": "<no title>",
+      "url": "https://harmonic-resonance.github.io/harmonic-resonance.github.io/intro.html",
+      "description": "HARMONIC resonance is a set of Python tools for generating music",
+      "description_source": "fallback",
+      "image_alt": "<no title>"
+    },
+    "mission/index": {
+      "id": "mission/index",
+      "docname": "mission/index",
+      "type": "article",
+      "title": "mission",
+      "url": "https://harmonic-resonance.github.io/harmonic-resonance.github.io/mission/",
+      "description_source": "empty",
+      "image_alt": "mission"
+    },
+    "modules/index": {
+      "id": "modules/index",
+      "docname": "modules/index",
+      "type": "article",
+      "title": "harmonic-resonance.harmonic-resonance",
+      "url": "https://harmonic-resonance.github.io/harmonic-resonance.github.io/modules/",
+      "description_source": "empty",
+      "image_alt": "harmonic-resonance.harmonic-resonance"
+    },
+    "refs/index": {
+      "id": "refs/index",
+      "docname": "refs/index",
+      "type": "article",
+      "title": "references",
+      "url": "https://harmonic-resonance.github.io/harmonic-resonance.github.io/refs/",
+      "description_source": "empty",
+      "image_alt": "references"
+    },
+    "todos": {
+      "id": "todos",
+      "docname": "todos",
+      "type": "article",
+      "title": "todos",
+      "url": "https://harmonic-resonance.github.io/harmonic-resonance.github.io/todos.html",
+      "description_source": "empty",
+      "image_alt": "todos"
+    },
+    "usage/index": {
+      "id": "usage/index",
+      "docname": "usage/index",
+      "type": "article",
+      "title": "usage",
+      "url": "https://harmonic-resonance.github.io/harmonic-resonance.github.io/usage/",
+      "description_source": "empty",
+      "image_alt": "usage"
+    }
+  },
+  "labels": {}
+}
