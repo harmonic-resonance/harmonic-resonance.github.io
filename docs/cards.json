@@ -5,112 +5,273 @@
     "org_name": "HARMONIC resonance",
     "repo": "harmonic-resonance.github.io",
     "repo_name": "HARMONIC resonance",
-    "title": "Harmonic Resonance",
-    "base_url": "https://harmonic-resonance.github.io/harmonic-resonance.github.io",
+    "title": "HARMONIC resonance",
+    "base_url": "https://harmonic-resonance.github.io",
     "github_url": "https://github.com/harmonic-resonance/harmonic-resonance.github.io",
-    "emblem": ""
+    "emblem": "https://harmonic-resonance.github.io/_static/medallion.svg"
   },
   "cards": {
-    "changelog": {
-      "id": "changelog",
-      "docname": "changelog",
+    "about": {
+      "id": "about",
+      "docname": "about",
       "type": "article",
-      "title": "changelog",
-      "url": "https://harmonic-resonance.github.io/harmonic-resonance.github.io/changelog.html",
-      "description_source": "empty",
-      "image_alt": "changelog"
+      "title": "About",
+      "url": "https://harmonic-resonance.github.io/about.html",
+      "kicker": "HARMONIC resonance",
+      "description": "About HARMONIC resonance and its place in the phi ARCHITECT ecosystem.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/_static/medallion.svg",
+      "image_alt": "About"
     },
-    "demos/demo": {
-      "id": "demos/demo",
-      "docname": "demos/demo",
+    "connect": {
+      "id": "connect",
+      "docname": "connect",
       "type": "article",
-      "title": "demo",
-      "url": "https://harmonic-resonance.github.io/harmonic-resonance.github.io/demos/demo.html",
-      "description_source": "empty",
-      "image_alt": "demo"
-    },
-    "demos/index": {
-      "id": "demos/index",
-      "docname": "demos/index",
-      "type": "article",
-      "title": "demos",
-      "url": "https://harmonic-resonance.github.io/harmonic-resonance.github.io/demos/",
-      "description_source": "empty",
-      "image_alt": "demos"
-    },
-    "glossary": {
-      "id": "glossary",
-      "docname": "glossary",
-      "type": "article",
-      "title": "glossary",
-      "url": "https://harmonic-resonance.github.io/harmonic-resonance.github.io/glossary.html",
-      "description_source": "empty",
-      "image_alt": "glossary"
+      "title": "Connect",
+      "url": "https://harmonic-resonance.github.io/connect.html",
+      "kicker": "HARMONIC resonance",
+      "description": "Links to HARMONIC resonance repositories and peer organizations of phi ARCHITECT.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/_static/medallion.svg",
+      "image_alt": "Connect"
     },
     "index": {
       "id": "index",
       "docname": "index",
       "type": "project",
       "title": "HARMONIC resonance",
-      "url": "https://harmonic-resonance.github.io/harmonic-resonance.github.io/",
-      "description": "HARMONIC resonance is a set of Python tools for generating music",
-      "description_source": "fallback",
+      "url": "https://harmonic-resonance.github.io/",
+      "kicker": "HARMONIC resonance",
+      "description": "Central portal of HARMONIC resonance — musicology, exact-rational tuning lattices, isolated multitrack groove rehearsal, chord charts, and MIDI tooling by phi ARCHITECT.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/_static/medallion.svg",
       "image_alt": "HARMONIC resonance"
     },
-    "intro": {
-      "id": "intro",
-      "docname": "intro",
+    "log/26.339-081000/index": {
+      "id": "log/26.339-081000/index",
+      "docname": "log/26.339-081000/index",
+      "type": "log",
+      "title": "Launching the Monochord Medallion, Musical Orders & Modernized Portal",
+      "url": "https://harmonic-resonance.github.io/log/26.339-081000/",
+      "kicker": "HARMONIC resonance",
+      "description": "Adopting the monochord & Euler 5-limit Tonnetz medallion, launching harmonic-resonance/orders on the portal, and upgrading harmonic-resonance.github.io and .github to the Foundation directory-card architecture.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/_static/medallion.svg",
+      "image_alt": "Launching the Monochord Medallion, Musical Orders & Modernized Portal",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.339-081000",
+        "tags": [
+          "harmonic-resonance",
+          "orders",
+          "tonnetz",
+          "groove",
+          "chordulator",
+          "foundation"
+        ],
+        "categories": [
+          "release",
+          "portal",
+          "orders"
+        ]
+      }
+    },
+    "log/index": {
+      "id": "log/index",
+      "docname": "log/index",
       "type": "article",
-      "title": "<no title>",
-      "url": "https://harmonic-resonance.github.io/harmonic-resonance.github.io/intro.html",
-      "description": "HARMONIC resonance is a set of Python tools for generating music",
-      "description_source": "fallback",
-      "image_alt": "<no title>"
+      "title": "Log",
+      "url": "https://harmonic-resonance.github.io/log/",
+      "kicker": "HARMONIC resonance",
+      "description": "Chronological log of HARMONIC resonance musicology, tuning orders, and software updates.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/_static/medallion.svg",
+      "image_alt": "Log"
     },
     "mission/index": {
       "id": "mission/index",
       "docname": "mission/index",
       "type": "article",
-      "title": "mission",
-      "url": "https://harmonic-resonance.github.io/harmonic-resonance.github.io/mission/",
-      "description_source": "empty",
-      "image_alt": "mission"
+      "title": "Mission",
+      "url": "https://harmonic-resonance.github.io/mission/",
+      "kicker": "HARMONIC resonance",
+      "description": "Mission and acoustic foundations of HARMONIC resonance — code for good vibrations.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/_static/medallion.svg",
+      "image_alt": "Mission"
     },
-    "modules/index": {
-      "id": "modules/index",
-      "docname": "modules/index",
-      "type": "article",
-      "title": "harmonic-resonance.harmonic-resonance",
-      "url": "https://harmonic-resonance.github.io/harmonic-resonance.github.io/modules/",
-      "description_source": "empty",
-      "image_alt": "harmonic-resonance.harmonic-resonance"
+    "projects/chordulator": {
+      "id": "projects/chordulator",
+      "docname": "projects/chordulator",
+      "type": "project",
+      "title": "chordulator",
+      "url": "https://harmonic-resonance.github.io/projects/chordulator.html",
+      "subtitle": "Chord Sheet Markup Language (.csml) authoring and rendering tools",
+      "kicker": "HARMONIC resonance",
+      "hero_kicker": "HARMONIC • chordulator",
+      "description": "Plain-text Chord Sheet Markup Language (.csml) compiler, formatter, and playback tools for rehearsal chord charts and harmonic progressions.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/_static/medallion.svg",
+      "image": "https://harmonic-resonance.github.io/_static/medallion.svg",
+      "image_alt": "chordulator",
+      "facets": {
+        "site_url": "https://harmonic-resonance.github.io/chordulator/",
+        "github_url": "https://github.com/harmonic-resonance/chordulator",
+        "kinds": [
+          "Rehearsal & Charts"
+        ],
+        "topics": [
+          "CSML",
+          "Charts",
+          "Harmony"
+        ]
+      }
     },
-    "refs/index": {
-      "id": "refs/index",
-      "docname": "refs/index",
-      "type": "article",
-      "title": "references",
-      "url": "https://harmonic-resonance.github.io/harmonic-resonance.github.io/refs/",
-      "description_source": "empty",
-      "image_alt": "references"
+    "projects/dreamer": {
+      "id": "projects/dreamer",
+      "docname": "projects/dreamer",
+      "type": "project",
+      "title": "dreamer",
+      "url": "https://harmonic-resonance.github.io/projects/dreamer.html",
+      "subtitle": "Music-to-visuals generative composition experiments",
+      "kicker": "HARMONIC resonance",
+      "hero_kicker": "HARMONIC • dreamer",
+      "description": "Experimental visual synthesis tools translating musical timing, harmonic intervals, and groove dynamics into generative graphics.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/_static/medallion.svg",
+      "image": "https://harmonic-resonance.github.io/_static/medallion.svg",
+      "image_alt": "dreamer",
+      "facets": {
+        "site_url": "https://harmonic-resonance.github.io/dreamer/",
+        "github_url": "https://github.com/harmonic-resonance/dreamer",
+        "kinds": [
+          "MIDI & Synthesis"
+        ],
+        "topics": [
+          "Visuals",
+          "Audio",
+          "Generative"
+        ]
+      }
     },
-    "todos": {
-      "id": "todos",
-      "docname": "todos",
-      "type": "article",
-      "title": "todos",
-      "url": "https://harmonic-resonance.github.io/harmonic-resonance.github.io/todos.html",
-      "description_source": "empty",
-      "image_alt": "todos"
+    "projects/groove": {
+      "id": "projects/groove",
+      "docname": "projects/groove",
+      "type": "project",
+      "title": "groove",
+      "url": "https://harmonic-resonance.github.io/projects/groove.html",
+      "subtitle": "Isolated multitrack stem rehearsal CLI & Textual TUI",
+      "kicker": "HARMONIC resonance",
+      "hero_kicker": "HARMONIC • groove",
+      "description": "Flagship CLI and Textual TUI cataloging isolated multitrack audio stems (tracks.csv), launching pre-aligned Audacity 4 rehearsal projects, and rendering chords.csml charts.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/_static/medallion.svg",
+      "image": "https://harmonic-resonance.github.io/_static/medallion.svg",
+      "image_alt": "groove",
+      "facets": {
+        "site_url": "https://harmonic-resonance.github.io/groove/",
+        "github_url": "https://github.com/harmonic-resonance/groove",
+        "kinds": [
+          "Rehearsal & Charts"
+        ],
+        "topics": [
+          "Groove",
+          "Audio",
+          "CLI / TUI"
+        ]
+      }
     },
-    "usage/index": {
-      "id": "usage/index",
-      "docname": "usage/index",
+    "projects/index": {
+      "id": "projects/index",
+      "docname": "projects/index",
       "type": "article",
-      "title": "usage",
-      "url": "https://harmonic-resonance.github.io/harmonic-resonance.github.io/usage/",
-      "description_source": "empty",
-      "image_alt": "usage"
+      "title": "Projects",
+      "url": "https://harmonic-resonance.github.io/projects/",
+      "kicker": "HARMONIC resonance",
+      "description": "Searchable directory of HARMONIC resonance repositories — groove rehearsal, chord charts, musical orders, MIDI utilities, and soundfonts.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/_static/medallion.svg",
+      "image_alt": "Projects"
+    },
+    "projects/midiator": {
+      "id": "projects/midiator",
+      "docname": "projects/midiator",
+      "type": "project",
+      "title": "midiator",
+      "url": "https://harmonic-resonance.github.io/projects/midiator.html",
+      "subtitle": "Python toolkit for orchestrating multi-voice MIDI parts",
+      "kicker": "HARMONIC resonance",
+      "hero_kicker": "HARMONIC • midiator",
+      "description": "Python module built on mido for structuring, composing, and orchestrating multi-voice MIDI arrangements and rhythmic patterns in code.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/_static/medallion.svg",
+      "image": "https://harmonic-resonance.github.io/_static/medallion.svg",
+      "image_alt": "midiator",
+      "facets": {
+        "site_url": "https://harmonic-resonance.github.io/midiator/",
+        "github_url": "https://github.com/harmonic-resonance/midiator",
+        "kinds": [
+          "MIDI & Synthesis"
+        ],
+        "topics": [
+          "MIDI",
+          "Composition",
+          "Python"
+        ]
+      }
+    },
+    "projects/phi-midi": {
+      "id": "projects/phi-midi",
+      "docname": "projects/phi-midi",
+      "type": "project",
+      "title": "phi-midi",
+      "url": "https://harmonic-resonance.github.io/projects/phi-midi.html",
+      "subtitle": "Foundational Python MIDI generation and manipulation utilities",
+      "kicker": "HARMONIC resonance",
+      "hero_kicker": "HARMONIC • phi-midi",
+      "description": "Core Python MIDI generation, inspection, and symbolic composition utilities exploring algorithmic harmony and rhythm.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/_static/medallion.svg",
+      "image": "https://harmonic-resonance.github.io/_static/medallion.svg",
+      "image_alt": "phi-midi",
+      "facets": {
+        "site_url": "https://harmonic-resonance.github.io/phi-midi/",
+        "github_url": "https://github.com/harmonic-resonance/phi-midi",
+        "kinds": [
+          "MIDI & Synthesis"
+        ],
+        "topics": [
+          "MIDI",
+          "Composition",
+          "Python"
+        ]
+      }
+    },
+    "projects/soundfonts": {
+      "id": "projects/soundfonts",
+      "docname": "projects/soundfonts",
+      "type": "project",
+      "title": "soundfonts",
+      "url": "https://harmonic-resonance.github.io/projects/soundfonts.html",
+      "subtitle": "Curated SoundFont instrument banks and offline rendering catalog",
+      "kicker": "HARMONIC resonance",
+      "hero_kicker": "HARMONIC • soundfonts",
+      "description": "Curated SF2 SoundFont instrument banks, metadata catalog, and offline MIDI synthesis references for TiMidity++ and FluidSynth workflows.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/_static/medallion.svg",
+      "image": "https://harmonic-resonance.github.io/_static/medallion.svg",
+      "image_alt": "soundfonts",
+      "facets": {
+        "github_url": "https://github.com/harmonic-resonance/soundfonts",
+        "kinds": [
+          "MIDI & Synthesis"
+        ],
+        "topics": [
+          "Audio",
+          "Synthesis",
+          "Soundfonts"
+        ]
+      }
     }
   },
   "labels": {}
