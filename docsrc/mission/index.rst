@@ -26,5 +26,5 @@ The Five Peer Organizations
 - `GEOMETOR <https://geometor.com>`_ — *Exploring the architecture of all that is*
 - `PHOTON platform <https://photon-platform.github.io>`_ — *Tools for gathering, curating, publishing, and broadcasting knowledge*
 - `phi ARCHITECT <https://phiarchitect.com>`_ — *Architectural anchors, measured reconstructions, and broadcast worlds*
-- `phi-WORKS <https://github.com/phi-WORKS>`_ — *3D CAD/BIM, DIY fabrication, and habitat operations*
+- `phi-WORKS <https://phi-works.github.io>`_ — *3D CAD/BIM, DIY fabrication, and habitat operations*
 - **HARMONIC resonance** — *Musicology, tuning lattices, groove mechanics, and MIDI tooling*

@@ -12,4 +12,4 @@ Connect
 - **GitHub Profile**: `github.com/phiarchitect <https://github.com/phiarchitect>`_
 - **GEOMETOR**: `geometor.com <https://geometor.com>`_ · `github.com/geometor <https://github.com/geometor>`_
 - **PHOTON platform**: `photon-platform.github.io <https://photon-platform.github.io>`_ · `github.com/photon-platform <https://github.com/photon-platform>`_
-- **phi-WORKS**: `github.com/phi-WORKS <https://github.com/phi-WORKS>`_
+- **phi-WORKS**: `phi-works.github.io <https://phi-works.github.io>`_ · `github.com/phi-WORKS <https://github.com/phi-WORKS>`_
